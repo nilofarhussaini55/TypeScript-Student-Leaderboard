@@ -3,4 +3,5 @@ type Student = {
   name: string;
   grade: number;
   isActive: boolean;
+  course: "Frontend" | "Backend" | "Fullstack";
 };
