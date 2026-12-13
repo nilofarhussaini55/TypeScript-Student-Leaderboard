@@ -1,3 +1,5 @@
+
+// Step 1: Define Student Type
 type Student = {
   id: number;
   name: string;
@@ -6,15 +8,15 @@ type Student = {
   course: "Frontend" | "Backend" | "Fullstack";
 };
 
+// Step 2: Create getTopStudents Function
 function getTopStudents(
   students: Student[],
   minGrade: number
 ): Student[] {
-
   return students.filter(student => student.grade >= minGrade);
+}
 
-};
-
+// Step 3: Create Sample Students
 const students: Student[] = [
   {
     id: 1,
@@ -36,7 +38,18 @@ const students: Student[] = [
     grade: 85,
     isActive: false,
     course: "Fullstack"
+  },
+  {
+    id: 4,
+    name: "Zahra",
+    grade: 90,
+    isActive: true,
+    course: "Frontend"
   }
 ];
 
-console.log(getTopStudents(students, 80));
+// Step 4: Test Function
+const topStudents = getTopStudents(students, 80);
+
+console.log("Top Students:");
+console.log(topStudents);
